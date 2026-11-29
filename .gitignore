@@ -1,4 +1,7 @@
 /data/*
-/data copy/*
+/data_copy/*
 /data_web/*
+/data_clean/*
+/webcam_clean/*
+/webcam_test/*
 .env
